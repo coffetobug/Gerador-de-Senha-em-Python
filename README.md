@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="./assets/Stressed Work GIF by SHARK IN THE SUIT®.gif" width="100%" alt="Gif Password">
+</p>
+
+
+
+
 <div align="center">
 
 # 🔐 Gerador de Senhas em Python
