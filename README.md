@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/Stressed Work GIF by SHARK IN THE SUIT®.gif" width="100%" alt="Gif Password">
+  <img src="./assets/Stressed Work GIF by SHARK IN THE SUIT®.gif" width="50%" alt="Gif Password">
 </p>
 
 
